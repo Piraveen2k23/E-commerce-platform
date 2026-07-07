@@ -1,0 +1,137 @@
+.order-history-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .order-history-page {
+    grid-template-columns: 1fr;
+  }
+}
+
+.history-content {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.history-content h1 {
+  margin-top: 0;
+  margin-bottom: 2rem;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.no-orders p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.orders-header {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  font-weight: bold;
+  color: #555;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.order-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  padding: 1rem;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.order-row:last-child {
+  border-bottom: none;
+}
+
+.order-id {
+  font-weight: 500;
+  color: #333;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.status-delivered {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-shipped {
+  background-color: #cce5ff;
+  color: #004085;
+}
+
+.status-cancelled {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.btn-view-order {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  background-color: #f8f9fa;
+  color: #007bff;
+  text-decoration: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.btn-view-order:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .orders-header {
+    display: none;
+  }
+  
+  .order-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+  }
+  
+  .order-row span::before {
+    content: attr(data-label);
+    font-weight: bold;
+    margin-right: 0.5rem;
+    display: inline-block;
+    width: 80px;
+  }
+}
